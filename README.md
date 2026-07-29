@@ -32,7 +32,7 @@ My goal is to develop technologies that connect AI, robotics and embedded system
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,c,sql,koatlin,javascript" />
+<img src="https://skillicons.dev/icons?i=java,python,c,sql,kotlin,javascript" />
 </p>
 Always open to learning new technologies and programming languages including GO, C++...
 
@@ -72,7 +72,7 @@ Always open to learning new technologies and programming languages including GO,
 
 ## Currently Learning
 
-- Advanced Artificial Intelligence
+- Artificial Intelligence
 - Embedded Linux
 - Robotics
 - Computer Vision
@@ -102,17 +102,17 @@ Repository: [Connected Games Platform](https://github.com/pietro-vim/connected-g
 [Database for emotional conversations between robots and humans: Human-Robot-Interaction Emotion DB](https://github.com/pietro-vim/hri-emotion-db)
 [OOP project: Java Bulletin Board](https://github.com/pietro-vim/java-bulletin-board)
 [Software Engineering project: Hospital Resource Planner](https://github.com/pietro-vim/hospital-resource-planner)
-[Java Compiler: ](https://github.com/pietro-vim/compiler)
+[Java Compiler](https://github.com/pietro-vim/compiler)
 
 
 ## Contacts
 
 LinkedIn:
-[https://www.linkedin.com/in/pietro-757610364/]
+[LinkedIn](https://www.linkedin.com/in/pietro-757610364/)
 
 Email:
-[pietromezz2204@gmail.com]
-[pietro.mezzatesta22@gmail.com]
+[pietromezz2204@gmail.com](mailto:pietromezz2204@gmail.com)
+[pietro.mezzatesta22@gmail.com](mailto:pietro.mezzatesta22@gmail.com)
 
 
 ---
